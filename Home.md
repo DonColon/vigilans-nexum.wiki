@@ -1,3 +1,9 @@
-## Vigilans Nexum
+This wiki serves as a game design document by describing the relevant aspects of the game (Setting, Gameplay, Levels). You can navigate through the pages by using the table of contents down below:
 
-Vigilans Nexum is a tactical, turn- and tile-based RPG with a deep story about trust and the invisible bonds that connects the people on the battlefield. This game is inspired by the by the fire emblem franchise and tries to capture the essence of the fire emblem games with a twist on the gameplay mechanics.
+## Table of Contents
+
+1. [Overview](Overview.md)
+2. [Game Setting](Game Setting.md)
+3. [Gameplay and Mechanics](Gameplay and Mechanics.md)
+4. [Levels](Levels.md)
+5. [Assets](Assets.md)
