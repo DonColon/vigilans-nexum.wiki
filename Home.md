@@ -3,7 +3,7 @@ This wiki serves as a game design document by describing the relevant aspects of
 ## Table of Contents
 
 1. [Overview](Overview.md)
-2. [Game Setting](Game Setting.md)
-3. [Gameplay and Mechanics](Gameplay and Mechanics.md)
+2. [Game Setting](Game%20Setting.md)
+3. [Gameplay and Mechanics](Gameplay%20and%20Mechanics.md)
 4. [Levels](Levels.md)
 5. [Assets](Assets.md)
