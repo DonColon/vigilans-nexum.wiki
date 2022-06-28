@@ -8,6 +8,15 @@ Vigilans Nexum is a tactical, turn- and tile-based RPG with a deep story about t
 
 ## Audience
 
+This game is for players which like to experience an epic story with tactical gameplay and thoughtful management of multiple characters. Different game modes allow casual players to enjoy the story and gives hardcore players an excellent challenge. 
+
 - **Age:** 15 - 30 years
 - **Gender:** Male / Female
 - **Location:** Japan, America, EU
+- **Platform:** Desktop, Mobile, Nintendo Switch?
+
+## Team
+
+| Name                                          | Role                          |
+| --------------------------------------------- | ----------------------------- |
+| [Dardan Rrafshi](https://github.com/DonColon) | Main Developer, Main Designer |
