@@ -6,4 +6,4 @@ This wiki serves as a game design document by describing the relevant aspects of
 2. [Game Setting](Game-Setting)
 3. [Game Mechanics](Game-Mechanics)
 4. [Levels](Levels)
-5. [Assets](Assets)
+5. [Game Catalog](Game-Catalog)
