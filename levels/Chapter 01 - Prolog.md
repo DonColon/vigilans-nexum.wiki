@@ -1,6 +1,6 @@
 ## Layout
 
-
+...
 
 ## Objectives
 
@@ -15,7 +15,8 @@
 
 ## Items
 
-
+...
 
 ## Walktrough
 
+...
