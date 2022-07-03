@@ -1,1 +1,1 @@
-- [Chapter 01: Prolog](Chapter-01-Prolog)
+- [Level 01: Prolog](Level-01-Prolog)
