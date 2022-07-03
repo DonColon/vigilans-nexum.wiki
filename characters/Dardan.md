@@ -1,14 +1,32 @@
 ## Personal Information
 
+**Name:**
 
+**Gender:**
+
+**Age:**
+
+**Height:**
+
+**Birthday:**
+
+**Nationality:**
+
+**Residence:**
 
 ## Personality
 
-
+...
 
 ## Backstory
 
+...
 
+## Recruitment
+
+**Starting Class:**
+
+...
 
 ## Base Stats
 
@@ -22,18 +40,24 @@
 | ---- | ---- | -------- | ----- | --------- | ----- | ---- | ------- | ---------- |
 |      |      |          |       |           |       |      |         |            |
 
+## Max Stats
+
+| HP   | MP   | Strength | Magic | Dexterity | Speed | Luck | Defense | Resistance |
+| ---- | ---- | -------- | ----- | --------- | ----- | ---- | ------- | ---------- |
+|      |      |          |       |           |       |      |         |            |
+
 ## Abilities
 
-| Level | Ability |
-| ----- | ------- |
-|       |         |
-|       |         |
-|       |         |
+| Class | Level | Ability |
+| ----- | ----- | ------- |
+|       |       |         |
+|       |       |         |
+|       |       |         |
 
 ## Magic
 
-| Level | Magic |
-| ----- | ----- |
-|       |       |
-|       |       |
-|       |       |
+| Class | Level | Magic |
+| ----- | ----- | ----- |
+|       |       |       |
+|       |       |       |
+|       |       |       |
