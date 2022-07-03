@@ -1,6 +1,6 @@
 ## Main Characters
 
-- [Dardan](character/Dardan)
+- [Dardan](Dardan)
 
 ## Side Characters
 
