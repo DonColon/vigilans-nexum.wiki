@@ -54,6 +54,14 @@
 |       |       |         |
 |       |       |         |
 
+## Combat Arts
+
+| Class | Level | Ability |
+| ----- | ----- | ------- |
+|       |       |         |
+|       |       |         |
+|       |       |         |
+
 ## Magic
 
 | Class | Level | Magic |

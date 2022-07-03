@@ -1,6 +1,0 @@
-## Gameplay
-
-
-
-## Mechanics
-
