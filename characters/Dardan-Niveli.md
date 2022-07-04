@@ -10,7 +10,7 @@
 
 **Birthday:**
 
-**Nationality:**
+**Nationality:** 
 
 **Residence:**
 

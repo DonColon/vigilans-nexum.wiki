@@ -4,4 +4,5 @@
 - [Abilities](Abilities)
 - [Combat Arts](Combat-Arts)
 - [Magic Spells](Magic-Spells)
+- [Unit Classes](Unit-Classes)
 
