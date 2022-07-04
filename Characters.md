@@ -1,6 +1,6 @@
 ## Main Characters
 
-- [Dardan Niveli](Dardan Niveli)
+- [Dardan Niveli](Dardan-Niveli)
 
 ## Side Characters
 
