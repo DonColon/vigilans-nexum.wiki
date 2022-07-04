@@ -13,3 +13,16 @@
 ## Bows
 
 ...
+
+## Daggers
+
+...
+
+## Whips
+
+...
+
+## Knuckles
+
+...
+
