@@ -1,0 +1,16 @@
+## Rings
+
+...
+
+## Gems
+
+...
+
+## Staves
+
+...
+
+## Schields
+
+...
+

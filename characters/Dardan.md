@@ -62,7 +62,7 @@
 |       |       |         |
 |       |       |         |
 
-## Magic
+## Magic Spells
 
 | Class | Level | Magic |
 | ----- | ----- | ----- |
