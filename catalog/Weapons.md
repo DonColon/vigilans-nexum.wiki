@@ -1,3 +1,15 @@
+```mermaid
+flowchart LR
+	swords(Swords)
+	lances(Lances)
+	axes(Axes)
+	bows(Bows)
+	daggers(Daggers)
+	whips(Whips)
+	gauntlets(Gauntlets)
+	
+```
+
 ## Swords
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
@@ -52,7 +64,7 @@
 |      |       |      |          |       |        |      |      |             |
 |      |       |      |          |       |        |      |      |             |
 
-## Knuckles
+## Gauntlets
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
 | ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |

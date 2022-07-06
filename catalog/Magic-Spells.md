@@ -1,53 +1,79 @@
+```mermaid
+flowchart LR
+	water(Water)
+	fire(Fire)
+	wind(Wind)
+	earth(Earth)
+	thunder(Thunder)
+	
+	water--beats--->fire
+	fire--beats--->wind
+	wind--beats--->earth
+	earth--beats--->thunder
+	thunder--beats--->water
+```
+
+
+
 ## Wind
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
 
 ## Fire
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
 
 ## Thunder
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+
+## Earth
+
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
 
 ## Water
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
 
 ## Dark
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
 
 ## Light
 
-| Name | MP Cost | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ------- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
-|      |         |       |      |          |       |        |      |      |             |
+| Name | Might | Hit  | Critical | Range | Weight | MP Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ------- | ----------- |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
+|      |       |      |          |       |        |         |             |
