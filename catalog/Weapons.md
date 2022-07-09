@@ -1,16 +1,34 @@
 ```mermaid
-flowchart LR
-	swords(Swords)
-	lances(Lances)
-	axes(Axes)
-	bows(Bows)
-	daggers(Daggers)
-	whips(Whips)
-	gauntlets(Gauntlets)
+flowchart
+	subgraph Close Combat
+	    whips(Whips)
+        lances(Lances)
+        swords(Swords)
+        axes(Axes)
+        gauntlets(Gauntlets)
+
+        whips--beats--->lances
+        lances--beats--->swords
+        swords--beats--->axes
+        axes--beats--->gauntlets
+        gauntlets--beats--->whips
+	end
+	
+	subgraph Ranged Combat
+		close-combat(Close Combat)
+		explosives(Explosives)
+		bows(Bows)
+		
+		close-combat--beats--->explosives
+		explosives--beats--->bows
+		bows--beats--->close-combat
+	end
+
+
 	
 ```
 
-## Swords
+## Lances
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
 | ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
@@ -19,7 +37,7 @@ flowchart LR
 |      |       |      |          |       |        |      |      |             |
 |      |       |      |          |       |        |      |      |             |
 
-## Lances
+## Swords
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
 | ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
@@ -37,16 +55,7 @@ flowchart LR
 |      |       |      |          |       |        |      |      |             |
 |      |       |      |          |       |        |      |      |             |
 
-## Bows
-
-| Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
-| ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
-|      |       |      |          |       |        |      |      |             |
-|      |       |      |          |       |        |      |      |             |
-|      |       |      |          |       |        |      |      |             |
-|      |       |      |          |       |        |      |      |             |
-
-## Daggers
+## Gauntlets
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
 | ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
@@ -64,7 +73,16 @@ flowchart LR
 |      |       |      |          |       |        |      |      |             |
 |      |       |      |          |       |        |      |      |             |
 
-## Gauntlets
+## Explosives
+
+| Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
+| ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |
+|      |       |      |          |       |        |      |      |             |
+|      |       |      |          |       |        |      |      |             |
+|      |       |      |          |       |        |      |      |             |
+|      |       |      |          |       |        |      |      |             |
+
+## Bows
 
 | Name | Might | Hit  | Critical | Range | Weight | Uses | Cost | Description |
 | ---- | ----- | ---- | -------- | ----- | ------ | ---- | ---- | ----------- |

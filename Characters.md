@@ -2,7 +2,7 @@
 
 - [Dardan Niveli](Dardan-Niveli)
 - [Leona Kaori](Leona-Kaori)
-- Tifa
+- Tifa von Thysia
 
 ## Side Characters
 
