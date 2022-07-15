@@ -12,3 +12,4 @@
 ## Part 02: A Bond Beyond Imagination
 
 - [Chapter 09: An Eternal Oath](Chapter-09-An-Eternal-Oath)
+
