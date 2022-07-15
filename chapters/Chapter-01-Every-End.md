@@ -41,3 +41,4 @@ Als die Schlacht vorüber ist, ist die Stadt vollkommen zerstört. Viele der bek
 Der Anführer der Waisen schwört erneut, dass sich alles zum Besseren entwickeln wird. Mit der neu erwachten Determination aus der schrecklichen Erfahrung, wollen die Kinder beim Wiederaufbau der Stadt zu helfen.
 
 **END CHAPTER 01**
+
