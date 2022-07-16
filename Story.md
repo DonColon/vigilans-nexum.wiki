@@ -9,7 +9,5 @@
 - [Chapter 07: ...Not By The Power They Are Graced With](Chapter-07-Not-By-The-Power-They-Are-Graced-With)
 - [Chapter 08: The Vigilant Knights](Chapter-08-The-Vigilant-Knights)
 
-## Part 02: A Bond Beyond Imagination
 
-- [Chapter 09: An Eternal Oath](Chapter-09-An-Eternal-Oath)
 
