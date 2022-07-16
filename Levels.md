@@ -8,8 +8,3 @@
 - [Level 06: Heroes Are Made By The Path They Choose...](Level-06-Heroes-Are-Made-By-The-Path-They-Choose)
 - [Level 07: ...Not By The Power They Are Graced With](Level-07-Not-By-The-Power-They-Are-Graced-With)
 - [Level 08: The Vigilant Knights](Level-08-The-Vigilant-Knights)
-
-## Part 02: A Bond Beyond Imagination
-
-- [Level 09: An Eternal Oath](Level-09-An-Eternal-Oath)
-
