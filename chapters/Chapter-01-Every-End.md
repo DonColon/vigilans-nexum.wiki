@@ -22,7 +22,7 @@ Sie werden von einer anderen Gruppe von Kindern als "Niemande" bezeichnet und ge
 
 ---
 
-Nachdem die feindseligen Kinder besiegt ihre Lektion gelernt haben, verspricht der Anführer der Waisenkinder, dass sie es zu etwas bringen werden, um nie wieder als "Niemande" bezeichnet zu werden. Sie machen sich auf den Weg zurück zum Waisenhaus als plötzlich die Stadt von zwei Armeen aus den beiden Ländern angegriffen werden. Beide Armeen sehen die Bewohner der Stadt als Feinde des gegnerischen Landes an. (da die Stadt direkt auf der Grenze liegt ist die Zugehörigkeit umstritten)
+Nachdem die feindseligen Kinder ihre Lektion gelernt haben, verspricht der Anführer der Waisenkinder, dass sie es zu etwas bringen werden, um nie wieder als "Niemande" bezeichnet zu werden. Sie machen sich auf den Weg zurück zum Waisenhaus als plötzlich die Stadt von zwei Armeen aus den beiden Ländern angegriffen werden. Beide Armeen sehen die Bewohner der Stadt als Feinde des gegnerischen Landes an. (da die Stadt direkt auf der Grenze liegt ist die Zugehörigkeit umstritten)
 
 Die Waisen erleben aus erster Hand, was es heißt Opfer eines Krieges zu werden. Tränen übergossen und voller Angst kämpfen sich die Kinder zum Waisenhaus zurück. Jedoch wurde das Waisenhaus in Flammen gesetzt und alle waren verschwunden. Der Anführer der Waisen versucht alles mögliche um einen kühlen Kopf zu bewahren und schlägt vor zu den Bunkern zu gehen. Auf dem Weg werden sie von einem Soldaten angegriffen
 
