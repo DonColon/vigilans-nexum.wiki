@@ -11,8 +11,13 @@
 ## Cities
 
 - [Bellum](Bellum)
+- [Emira](Emira)
+- [Mitran](Mitran)
+- [Luenava](Luenava)
 
 ## Villages
 
-...
+- [Nokoa](Nokoa)
+- [Okio](Okio)
+- [Kala](Kala)
 
