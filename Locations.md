@@ -12,8 +12,9 @@
 
 - [Bellum](Bellum)
 - [Emira](Emira)
-- [Mitran](Mitran)
+- [Athea](Athea)
 - [Luenava](Luenava)
+- [Mitran](Mitran)
 
 ## Villages
 
