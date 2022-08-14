@@ -23,9 +23,6 @@ flowchart
 		explosives--beats--->bows
 		bows--beats--->close-combat
 	end
-
-
-	
 ```
 
 ## Lances

@@ -1,3 +1,5 @@
+This section of the document describes the items, abilities and unit classes that can be used in the game.
+
 - [Weapons](Weapons)
 - [Accessoires](Accessoires)
 - [Consumables](Consumables)
