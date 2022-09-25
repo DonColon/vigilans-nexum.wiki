@@ -1,1 +1,1 @@
-![Tridera-001](assets/Tridera-001.jpg)
+![Tridera-001](Tridera-001.jpg)
