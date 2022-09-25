@@ -2,13 +2,13 @@
 
 - [Dardan Niveli](Dardan-Niveli)
 - [Leona Kaori](Leona-Kaori)
-- Hasan Karadeni
-- Martin Camini
-- Maksimo Prim
-- Maik Gracili
-- Angelina Woole
-- Richard Heimric
-- Elena Flavia
+- Hasan
+- [Ivan Grussinskin](Ivan-Grussinskin)
+- [Marven Camini](Marven-Camini)
+- [Maksimo Auditore](Maksimo-Auditore)
+- Maik
+- [Lina Yukari](Lina-Yukari)
+- [Elena Flavia](Elena-Flavia)
 
 ## The Kingdom of Adolla
 
