@@ -1,3 +1,2 @@
-**Vigilans Nexum**
-
-[Home](Home) | [Overview](Overview) | [Instagram @DonColon](https://www.instagram.com/doncolon/) | [Twitch @DonColon](https://www.twitch.tv/doncolon)
+**Vigilans Nexum**  
+[Instagram @DonColon](https://www.instagram.com/doncolon/) | [Twitch @DonColon](https://www.twitch.tv/doncolon) | [Youtube @DonColon](https://www.youtube.com/channel/UCoOaD0du25LCn8NOBgV7rCw)
